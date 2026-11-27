@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 色演算（依存なし）。sRGB ⇔ OKLab/OKLCH、色域マッピング、色差、WCAG コントラスト。
 // OKLab の行列は Björn Ottosson による公開定義（https://bottosson.github.io/posts/oklab/）。
 // DOM に触れない純粋関数のみ。

@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // コピー用テキストの生成。固定テンプレート＋現在の色データから、ローカルで決定的に作る（外部LLM不使用）。
 // 必ず「コピー直前の最新の state」から呼ぶこと。キャッシュしない。
 //

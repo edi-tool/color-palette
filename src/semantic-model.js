@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 語彙（印象語）モデル。語→色の1対1対応はせず、色の「範囲」と重みで表現する。
 // 辞書データ（vocab.json）は呼び出し側が読み込んで渡す（ブラウザは fetch、テストは fs）。
 

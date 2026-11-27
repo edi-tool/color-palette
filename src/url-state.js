@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // URL フラグメントへの状態の保存・復帰。サーバーには送られない（# 以降）。
 // 形式を変えるときは v を上げ、旧形式の読み取りを残す（互換性）。
 

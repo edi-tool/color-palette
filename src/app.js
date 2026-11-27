@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 画面の配線。状態の更新は state.js の reduce、文面は export.js、生成は palette-engine.js に任せ、
 // ここでは DOM の描画とイベントだけを扱う。
 

@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 色覚の多様性のシミュレーション（目安）。DOM に触れない純粋関数。
 // 行列は Machado, Oliveira & Fernandes (2009) "A Physiologically-based Model for Simulation of
 // Color Vision Deficiency"（IEEE TVCG 15(6)）の severity 1.0。著者公開ページの表の値を線形 sRGB に適用する。

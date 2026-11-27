@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 乱数（mulberry32）。同じ seed から同じ列を再現するため、Math.random は使わない。
 
 /** 複数の整数から 32bit seed を作る（FNV-1a 風）。 */

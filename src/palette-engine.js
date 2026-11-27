@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 配色生成エンジン。層別サンプリング（温度×彩度×調和）で方向性の枠を配分し、
 // 印象適合度の下限を守りつつ、最遠点選抜で似た案を避ける。DOM に触れない純粋関数。
 // 同じ (moods, usage非依存, mode, seed, page) からは必ず同じ結果になる（rng は seed 由来のみ）。

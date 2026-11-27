@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // アプリ状態。reduce は (state, action, ctx) → 新しい state の純粋関数。
 // ctx = { index }（語彙インデックス）。乱数は seed 由来のみなので再現できる。
 

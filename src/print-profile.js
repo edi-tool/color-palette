@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 // 印刷プロファイル（ICC）変換。Step 3 で実装するまで「未提供」を返す。
 // 一般式による裸の CMYK 近似値は、印刷用の値として誤解されるため出さない。
 
