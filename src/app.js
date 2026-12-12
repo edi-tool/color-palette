@@ -19,6 +19,12 @@ import { encodeState, decodeState } from './url-state.js';
 import { PRINT_NOTICE } from './print-profile.js';
 
 const $ = (id) => document.getElementById(id);
+
+// 共有URLのハッシュを残したまま、本文へフォーカスを移す。
+document.querySelector('.skip-link').addEventListener('click', (event) => {
+  event.preventDefault();
+  $('main-content').focus();
+});
 const wideQuery = window.matchMedia('(min-width: 960px)');
 
 let ctx;
